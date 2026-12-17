@@ -7,7 +7,7 @@ This device tree runs LineageOS 24.0 on top of Android 11 (A505FXXU9CVG1) vendor
 ## Device Specifications
 
 - **Device:** Samsung Galaxy A50 SM-A505F a505f
-- **Kernel:** 4.14.161 with embedded ramdisk based on Stock Base A505FXXU9CVG1 (Android 11)
+- **Kernel:** 4.14.161 with embedded ramdisk based on Stock Base A505FNXXU9CWB4 (Android 11)
 
 ## What Works
 
