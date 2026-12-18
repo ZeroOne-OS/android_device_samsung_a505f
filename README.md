@@ -2,7 +2,7 @@
 
 LineageOS 24.0 (Android 17) device tree for the Samsung Galaxy A50 SM-A505F.
 
-This device tree runs LineageOS 24.0 on top of Android 11 (A505FXXU9CVG1) vendor blobs with an embedded ramdisk in the kernel.
+This device tree runs LineageOS 24.0 on top of Android 11 (A505FNXXU9CWB4) vendor blobs with an embedded ramdisk in the kernel.
 
 ## Device Specifications
 
