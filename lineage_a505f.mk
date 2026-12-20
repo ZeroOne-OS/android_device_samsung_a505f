@@ -21,6 +21,19 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 ## Inherit from a505f device
 $(call inherit-product, device/samsung/a505f/device.mk)
 
+## ZeroOne OS flags (set before inheriting common_full_phone.mk)
+WITH_GMS := false
+WITH_REVANCED := false
+TARGET_SUPPORTS_BLUR := false
+IS_DEVICE_SUPPORT_REVERSE_CHARGING := false
+TARGET_BLOCK_PLAY_GCAM := true
+ZEROONE_MAINTAINER := Fakhri Adi Saputra
+
+TARGET_HAS_UDFPS := true
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+TARGET_SCREEN_HEIGHT := 2340
+TARGET_SCREEN_WIDTH := 1080
+
 ## Inherit some common lineage stuff
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
