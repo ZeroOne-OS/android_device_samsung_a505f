@@ -98,6 +98,20 @@ TARGET_KERNEL_CLANG_COMPILE := true
 TARGET_KERNEL_CLANG_VERSION := r547379
 TARGET_KERNEL_CROSS_COMPILE_PREFIX := aarch64-linux-gnu-
 TARGET_KERNEL_LLVM_BINUTILS := true
+TARGET_KERNEL_LIBC_SYSROOT_USE := host
+TARGET_KERNEL_ADDITIONAL_FLAGS += \
+    HOSTCC=clang \
+    HOSTCXX=clang++ \
+    CC=clang \
+    LD=ld.lld \
+    AR=llvm-ar \
+    NM=llvm-nm \
+    OBJCOPY=llvm-objcopy \
+    OBJDUMP=llvm-objdump \
+    STRIP=llvm-strip \
+    READELF=llvm-readelf \
+    HOSTAR=llvm-ar \
+    HOSTLD=ld.lld
 
 ## Partitions
 BOARD_BOOTIMAGE_PARTITION_SIZE := 57671680
