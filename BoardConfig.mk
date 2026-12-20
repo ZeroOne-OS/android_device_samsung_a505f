@@ -84,6 +84,9 @@ TARGET_USERIMAGES_USE_F2FS := true
 ## HIDL
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/compatibility_matrix.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
+    hardware/samsung/vintf/samsung_framework_compatibility_matrix.xml \
+    $(DEVICE_PATH)/device_framework_matrix.xml
 
 ## Include path
 TARGET_SPECIFIC_HEADER_PATH := $(DEVICE_PATH)/include
